@@ -28,7 +28,7 @@ Download `stock-media.skill` from [Releases](../../releases) and open it in Clau
 Or clone into your skills directory:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/stock-media-skill.git ~/.claude/skills/stock-media
+git clone https://github.com/anasdallah/stock-media-skill.git ~/.claude/skills/stock-media
 ```
 
 ### As a standalone CLI
@@ -36,7 +36,7 @@ git clone https://github.com/YOUR_USERNAME/stock-media-skill.git ~/.claude/skill
 No dependencies beyond Python 3.8+. The script uses only the standard library.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/stock-media-skill.git
+git clone https://github.com/anasdallah/stock-media-skill.git
 cd stock-media-skill
 python3 scripts/stock_media.py keys
 ```
