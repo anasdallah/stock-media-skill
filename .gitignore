@@ -1,0 +1,23 @@
+# Never commit API keys
+config.json
+.env
+*.key
+secrets.*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Skill package (attach to Releases instead of committing)
+*.skill
+
+# Downloaded media and generated credits
+assets/
+downloads/
+CREDITS.md
+
+# OS
+.DS_Store
+Thumbs.db
